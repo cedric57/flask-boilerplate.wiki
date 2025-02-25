@@ -11,7 +11,7 @@
 ### 🛠️ **Écosystème du projet**
 | Composant       | Technologies clés                          |
 |-----------------|--------------------------------------------|
-| **Core**        | Python 3.11, Clean Architecture, DDD       |
+| **Core**        | Python 3.12, Clean Architecture, DDD       |
 | **Infra**       | Flask, SQLAlchemy, Pydantic                |
 | **Qualité**     | pytest, mypy, flake8, pre-commit           |
 | **DevOps**      | Docker, Makefile, GitHub Actions           |
@@ -21,7 +21,7 @@
 <div align="center" style="margin-top: 20px;">
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Python 3.11](https://img.shields.io/badge/Python-3.11-blue.svg)](https://www.python.org/)
+[![Python 3.12](https://img.shields.io/badge/Python-3.12-blue.svg)](https://www.python.org/)
 ![Clean Architecture](https://img.shields.io/badge/Architecture-Clean-success.svg)
 ![DDD](https://img.shields.io/badge/Pattern-DDD-informational.svg)
 
