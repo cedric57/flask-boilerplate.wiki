@@ -46,7 +46,7 @@ flask-boilerplate/
 
 ## 🤝 Contribution
 - [[Guide de style|Code-Style-Guide]]
-- [[Signaler un bug|Report-Issue]]
+- [[Signaler un bug|https://github.com/cedric57/flask-boilerplate/issues]]
 - [[Roadmap|Project-Roadmap]]
 
 ---
