@@ -5,9 +5,9 @@ La Clean Architecture organise le code en couches concentriques, comme un oignon
 
 ```mermaid
 flowchart TD
-    A[[1. Domain]] --> B[[2. Application]]
-    B --> C[[3. Infrastructure]]
-    C --> D[[4. Presentation]]
+    A[Domain] --> B[Application]
+    B --> C[Infrastructure]
+    C --> D[Presentation]
     style A fill:#4CAF50,stroke:#388E3C
     style B fill:#2196F3,stroke:#1976D2
     style C fill:#FF9800,stroke:#F57C00
