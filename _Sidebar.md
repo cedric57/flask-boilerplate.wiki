@@ -17,6 +17,7 @@
 - [[Bounded Contexts|DDD-Bounded-Contexts]]
 - [[Entités & Agrégats|DDD-Entities-Aggregates]]
 - [[Value Objects|DDD-Value-Objects]]
+- [[Enums|DDD-Enums]]
 - [[Repositories|DDD-Repositories]]
 
 ---
