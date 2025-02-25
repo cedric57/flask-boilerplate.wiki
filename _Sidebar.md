@@ -16,6 +16,7 @@
 ### 🎯 Domain-Driven Design
 - [[Bounded Contexts|DDD-Bounded-Contexts]]
 - [[Entités & Agrégats|DDD-Entities-Aggregates]]
+- [[Value Objects|DDD-Value-Objects]]
 - [[Repositories|DDD-Repositories]]
 
 ---
