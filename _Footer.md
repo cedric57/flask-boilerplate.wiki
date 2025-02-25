@@ -13,7 +13,7 @@
 |-----------------|--------------------------------------------|
 | **Core**        | Python 3.12, Clean Architecture, DDD       |
 | **Infra**       | Flask, SQLAlchemy, Pydantic                |
-| **Qualité**     | pytest, mypy, flake8, pre-commit           |
+| **Qualité**     | pytest, mypy, ruff, pre-commit             |
 | **DevOps**      | Docker, Makefile, GitHub Actions           |
 
 ---
