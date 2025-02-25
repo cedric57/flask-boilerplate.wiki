@@ -25,7 +25,7 @@ flowchart TD
 - **Règles métier** complexes
 - Exceptions métier personnalisées
 
-### 📂 Dans votre projet :
+### 📂 Dans le projet :
 ```python
 # domain/users/entities.py
 class User:
@@ -55,7 +55,7 @@ class UserRepository(ABC):
 - Conversion DTO <-> Entités
 - Coordination entre domain et infrastructure
 
-### 📂 Dans votre projet :
+### 📂 Dans le projet :
 ```python
 # application/users/use_cases.py
 class RegisterUserUseCase:
@@ -80,7 +80,7 @@ class RegisterUserUseCase:
 - Configuration externe
 - Implémentation des repositories
 
-### 📂 Dans votre projet :
+### 📂 Dans le projet :
 ```python
 # infrastructure/persistence/sqlalchemy_repositories.py
 class SQLUserRepository(UserRepository):
@@ -111,7 +111,7 @@ def create_user():
 - Sérialisation/Validation des entrées
 - Gestion des erreurs HTTP
 
-### 📂 Dans votre projet :
+### 📂 Dans le projet :
 ```python
 # presentation/controllers/user_controller.py
 class UserController:
